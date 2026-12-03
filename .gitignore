@@ -1,0 +1,19 @@
+# arquivos locais
+.DS_Store
+Thumbs.db
+*.log
+# exportações com dados de clientes NUNCA vão para o GitHub
+*.json
+!manifest.json
+!site.webmanifest
+# O conteúdo editorial é versionado; backups de clientes continuam ignorados.
+!conteudo/
+!conteudo/*.json
+
+# Arquivos temporários gerados automaticamente pelo interpretador Python
+__pycache__/
+*.py[cod]
+!tools/site/gerado.json
+
+# Bot do Discord da Karen: só o package.json (a chave do Firebase fica no .env do PC)
+!karen-bot/package.json
