@@ -42,6 +42,8 @@ jobs:
         run: node tools/site/testar-busca.mjs
       - name: Testar Alvesinho, diagnósticos e simulador de upgrade
         run: node tools/site/testar-alvesinho.mjs
+      - name: Testar métricas do site e política de privacidade
+        run: node tools/site/testar-metricas-site.mjs
       - name: Testar cache e comportamento offline
         run: node tools/site/testar-sw.mjs
       - name: Testar inicialização segura do Firebase App Check
